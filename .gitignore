@@ -218,6 +218,7 @@ __marimo__/
 .streamlit/secrets.toml
 
 
-# 원본 데이터 파일 깃허브 업로드 제외
 data/raw/
 *.csv
+
+db/project.db
