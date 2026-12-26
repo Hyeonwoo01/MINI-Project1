@@ -20,7 +20,9 @@ AI 데이터분석 트랙 첫번째 미니 프로젝트입니다.
     프로젝트 최상위 폴더 하위에 `data/raw/` 폴더와 `db/` 폴더를 생성합니다.
     다운로드한 2개의 원본 CSV 파일을 `data/raw/` 폴더 내에 배치합니다.
     
-    `pandas`, `numpy`, `matplotlib`, `seaborn` 등 필수 분석 라이브러리가 설치되어 있어야 합니다.
+    `pandas`, `numpy`, `matplotlib`, `seaborn`, `pymysql`, `python-dotenv` 등 필수 분석 라이브러리가 설치되어 있어야 합니다.
+    
+    `.env.example`을 `.env`로 복사하고 MySQL 비밀번호를 `DB_PASSWORD`에 적습니다.
     
     `analysis.ipynb`:
     주피터 노트북을 열고 순차적으로 코드를 실행합니다.
